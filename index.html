@@ -1,0 +1,2156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stop staff burnout. Start better patient care. Delight.ai's AI patient concierge handles routine inquiries 24/7, freeing healthcare staff to focus on patient care.">
+    <meta name="keywords" content="healthcare AI, patient engagement, staff burnout, HIPAA compliant, patient concierge, healthcare automation">
+    <title>Delight.ai Healthcare | Stop Staff Burnout, Start Better Patient Care</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        :root {
+            /* Typography Families */
+            --font-family-primary: system-ui, -apple-system, 'Segoe UI', sans-serif;
+            --font-family-heading: Georgia, 'Times New Roman', serif;
+
+            /* Primary Brand Colors */
+            --color-black: #000000;
+            --color-black-soft: #0D0D0D;
+            --color-teal: #7DB5B8;
+            --color-teal-light: #A8CDD1;
+
+            /* Neutral Palette */
+            --color-white: #FFFFFF;
+            --color-gray-50: #FAFAFA;
+            --color-gray-100: #F5F5F5;
+            --color-gray-150: #E8E8E8;
+            --color-gray-200: #E0E0E0;
+            --color-gray-300: #D1D1D1;
+            --color-gray-600: #666666;
+            --color-gray-700: #4A4A4A;
+            --color-gray-800: #333333;
+
+            /* Accent Colors */
+            --color-yellow-green: #DDEF72;
+            --color-beige: #EBE8DD;
+
+            /* Layout Spacing */
+            --section-mb-desktop: 140px;
+            --section-mb-mobile: 100px;
+            --container-max-width: 1400px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-family-primary);
+            color: var(--color-black);
+            line-height: 1.6;
+            overflow-x: hidden;
+            font-weight: 400;
+        }
+
+        /* Top Banner */
+        .top-banner {
+            background: linear-gradient(90deg, #7DB5B8 0%, #A8CDD1 100%);
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            font-size: 15px;
+        }
+
+        .top-banner a {
+            color: white;
+            text-decoration: underline;
+            margin-left: 12px;
+        }
+
+        .container {
+            max-width: var(--container-max-width);
+            margin: 0 auto;
+            padding: 0 60px;
+        }
+
+        /* Header */
+        .layout-header-desk {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: var(--color-white);
+            border-bottom: 1px solid var(--color-gray-150);
+            transition: box-shadow 0.3s ease;
+        }
+
+        .layout-header-desk.scrolled {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+
+        .logo {
+            font-family: var(--font-family-primary);
+            font-size: 20px;
+            font-weight: 500;
+            color: var(--color-black);
+            text-decoration: none;
+        }
+
+        .capabilities-btn {
+            background: var(--color-gray-100);
+            border: 1px solid var(--color-gray-150);
+            border-radius: 8px;
+            padding: 8px 16px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        nav {
+            display: flex;
+            gap: 32px;
+        }
+
+        nav a {
+            font-weight: 400;
+            color: var(--color-black);
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+        }
+
+        nav a:hover {
+            opacity: 0.6;
+        }
+
+        nav a:hover {
+            color: var(--color-black);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .lang-selector {
+            text-transform: uppercase;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .btn-primary {
+            background: var(--color-black);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            height: 48px;
+            padding: 0 28px;
+            font-weight: 400;
+            font-size: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .btn-primary:hover {
+            opacity: 0.9;
+            transform: translateX(-3px);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--color-black);
+            border: 1px solid var(--color-gray-300);
+            border-radius: 8px;
+            height: 48px;
+            padding: 0 28px;
+            font-weight: 400;
+            font-size: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .btn-secondary:hover {
+            background: var(--color-black);
+            color: white;
+        }
+
+        /* Typography */
+        .style-h1 {
+            font-family: var(--font-family-heading);
+            font-size: 64px;
+            line-height: 110%;
+            letter-spacing: -1.28px;
+            margin-bottom: 24px;
+            font-weight: 400;
+        }
+
+        .style-h2 {
+            font-family: var(--font-family-heading);
+            font-size: 38px;
+            line-height: 120%;
+            letter-spacing: -0.76px;
+            margin-bottom: 24px;
+            font-weight: 400;
+        }
+
+        .style-h3 {
+            font-family: var(--font-family-heading);
+            font-size: 24px;
+            line-height: 130%;
+            margin-bottom: 16px;
+            font-weight: 400;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: 120px 0;
+            background: var(--color-white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            color: var(--color-gray-800);
+        }
+
+        .hero-subheadline {
+            font-size: 19px;
+            color: var(--color-gray-600);
+            margin-bottom: 32px;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+
+        .stat-item {
+            display: flex;
+            align-items: start;
+            gap: 10px;
+            font-size: 15px;
+        }
+
+        .stat-item i {
+            color: var(--color-black);
+            font-size: 16px;
+            margin-top: 3px;
+        }
+
+        .stat-item strong {
+            color: var(--color-black);
+            font-weight: 400;
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 32px;
+            flex-wrap: wrap;
+        }
+
+        .trust-badges {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 24px 0;
+            border-top: 1px solid var(--color-gray-150);
+        }
+
+        .trust-badge {
+            background: var(--color-white);
+            border: 1px solid var(--color-gray-200);
+            border-radius: 6px;
+            padding: 6px 14px;
+            font-size: 12px;
+            font-weight: 400;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--color-gray-700);
+        }
+
+        .trust-badge i {
+            color: var(--color-gray-600);
+            font-size: 11px;
+        }
+
+        .hero-image {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Section Spacing */
+        section {
+            padding: var(--section-mb-desktop) 0;
+        }
+
+        /* Quick Stats Callout Section */
+        .quick-stats-section {
+            background: var(--color-white);
+            padding: 60px 0;
+        }
+
+        .quick-stats-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, var(--color-beige) 0%, #DDD9CC 100%);
+            border-radius: 24px;
+            padding: 60px 70px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+        }
+
+        .quick-stats-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image:
+                radial-gradient(circle at 20% 30%, rgba(125, 181, 184, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(125, 181, 184, 0.08) 0%, transparent 40%);
+            pointer-events: none;
+        }
+
+        .quick-stats-container::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -5%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(125, 181, 184, 0.12) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .quick-stats-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .quick-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-bottom: 44px;
+        }
+
+        .quick-stat-item {
+            display: flex;
+            align-items: start;
+            gap: 14px;
+            font-size: 17px;
+            line-height: 1.5;
+        }
+
+        .quick-stat-item i {
+            color: var(--color-teal);
+            font-size: 20px;
+            margin-top: 2px;
+            flex-shrink: 0;
+        }
+
+        .quick-stat-item strong {
+            color: var(--color-gray-800);
+            font-weight: 400;
+        }
+
+        .quick-actions {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .quick-trust-badges {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding-top: 36px;
+            border-top: 1px solid rgba(0,0,0,0.08);
+        }
+
+        .quick-trust-badge {
+            background: rgba(255,255,255,0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0,0,0,0.06);
+            border-radius: 8px;
+            padding: 10px 18px;
+            font-size: 13px;
+            font-weight: 400;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--color-gray-700);
+            transition: all 0.3s ease;
+        }
+
+        .quick-trust-badge:hover {
+            background: rgba(255,255,255,0.9);
+            transform: translateY(-2px);
+        }
+
+        .quick-trust-badge i {
+            color: var(--color-teal);
+            font-size: 14px;
+        }
+
+        /* Problem Section */
+        .problem-section {
+            background: var(--color-gray-50);
+        }
+
+        .section-intro {
+            max-width: 900px;
+            margin: 0 auto 60px;
+            text-align: center;
+        }
+
+        .section-intro p {
+            font-size: 17px;
+            color: var(--color-gray-600);
+            line-height: 1.7;
+            font-weight: 300;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            margin-top: 60px;
+        }
+
+        .card {
+            background: var(--color-white);
+            border: 1px solid var(--color-gray-200);
+            border-radius: 8px;
+            padding: 32px;
+            transition: border-color 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: var(--color-gray-300);
+        }
+
+        .card-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--color-gray-100);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .card-icon i {
+            font-size: 22px;
+            color: var(--color-black);
+        }
+
+        .card h3 {
+            color: var(--color-black);
+            margin-bottom: 12px;
+            font-weight: 400;
+        }
+
+        .card p {
+            color: var(--color-gray-600);
+            line-height: 1.7;
+            margin-bottom: 20px;
+            font-weight: 300;
+        }
+
+        .card-stat {
+            background: var(--color-gray-50);
+            border-left: 2px solid var(--color-gray-300);
+            padding: 12px 16px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-style: italic;
+            color: var(--color-gray-700);
+            font-weight: 300;
+        }
+
+        /* Solution Section */
+        .solution-section {
+            background: var(--color-white);
+            color: var(--color-black);
+        }
+
+        .solution-section .style-h2 {
+            color: var(--color-black);
+            text-align: center;
+        }
+
+        .solution-section .section-intro {
+            color: var(--color-black);
+        }
+
+        .solution-section .section-intro p {
+            color: var(--color-gray-600);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 20px;
+        }
+
+        .feature-icon {
+            font-size: 32px;
+            flex-shrink: 0;
+        }
+
+        .feature-content h3 {
+            color: var(--color-black);
+            font-size: 20px;
+            margin-bottom: 12px;
+            font-weight: 400;
+        }
+
+        .feature-content p {
+            color: var(--color-gray-600);
+            line-height: 1.7;
+            font-weight: 300;
+        }
+
+        /* Use Case Section */
+        .use-case-section {
+            background: var(--color-white);
+        }
+
+        .use-case-card {
+            background: var(--color-white);
+            border: 1px solid var(--color-gray-200);
+            border-radius: 8px;
+            padding: 48px;
+            margin-bottom: 32px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .use-case-card:nth-child(even) {
+            background: var(--color-gray-50);
+            border: 1px solid var(--color-gray-150);
+        }
+
+        .use-case-card:nth-child(even) .use-case-content {
+            order: 2;
+        }
+
+        .use-case-card:nth-child(even) .use-case-visual {
+            order: 1;
+        }
+
+        .use-case-visual {
+            position: relative;
+        }
+
+        .use-case-visual img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .chat-example {
+            background: var(--color-white);
+            border: 1px solid var(--color-gray-200);
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+            font-family: var(--font-family-primary);
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .chat-message {
+            margin-bottom: 12px;
+            padding: 10px 14px;
+            border-radius: 8px;
+        }
+
+        .chat-message.ai {
+            background: var(--color-gray-200);
+            color: var(--color-black);
+            margin-right: 20%;
+        }
+
+        .chat-message.user {
+            background: var(--color-beige);
+            color: var(--color-black);
+            margin-left: 20%;
+        }
+
+        .chat-label {
+            font-weight: 400;
+            margin-bottom: 4px;
+            font-size: 11px;
+            opacity: 0.7;
+        }
+
+        .outcomes-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 24px;
+            padding-top: 24px;
+            border-top: 2px solid var(--color-gray-150);
+        }
+
+        .outcome-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+        }
+
+        .outcome-item i {
+            color: var(--color-gray-600);
+            font-size: 14px;
+        }
+
+        .outcome-item strong {
+            color: var(--color-black);
+            font-weight: 400;
+        }
+
+        /* Metrics Section */
+        .metrics-section {
+            background: var(--color-white);
+        }
+
+        .metrics-compact {
+            margin-top: 60px;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .metric-category-section {
+            margin-bottom: 48px;
+        }
+
+        .metric-category-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .metric-category-title {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--color-gray-600);
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .metrics-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+
+        .metric-item {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .metric-value {
+            font-family: var(--font-family-heading);
+            font-size: 36px;
+            color: var(--color-black);
+            font-weight: 400;
+            line-height: 1;
+        }
+
+        .metric-description {
+            font-size: 14px;
+            color: var(--color-gray-600);
+            font-weight: 300;
+            line-height: 1.5;
+        }
+
+        /* Comparison Section */
+        .comparison-section {
+            background: var(--color-white);
+        }
+
+        .comparison-table {
+            max-width: 1200px;
+            margin: 60px auto 0;
+            background: var(--color-white);
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--color-gray-200);
+        }
+
+        .comparison-table table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .comparison-table th {
+            background: var(--color-gray-100);
+            color: var(--color-black);
+            padding: 20px 24px;
+            font-size: 16px;
+            font-weight: 400;
+            text-align: left;
+        }
+
+        .comparison-table th:last-child {
+            background: var(--color-gray-100);
+        }
+
+        .comparison-table td {
+            padding: 20px 24px;
+            border-bottom: 1px solid var(--color-gray-150);
+            font-size: 14px;
+            line-height: 1.7;
+            font-weight: 300;
+        }
+
+        .comparison-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .comparison-table td:first-child {
+            color: var(--color-gray-600);
+        }
+
+        .comparison-table td:last-child {
+            color: var(--color-black);
+            font-weight: 400;
+            background: var(--color-gray-50);
+        }
+
+        /* Security Section */
+        .security-section {
+            background: var(--color-gray-50);
+        }
+
+        .security-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .security-category h3 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .security-category h3 i {
+            color: var(--color-gray-700);
+            font-size: 20px;
+        }
+
+        .security-item {
+            display: flex;
+            align-items: start;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .security-item i {
+            color: var(--color-gray-600);
+            font-size: 14px;
+            margin-top: 4px;
+        }
+
+        .security-item strong {
+            display: block;
+            margin-bottom: 3px;
+            font-weight: 400;
+        }
+
+        .security-item p {
+            color: var(--color-gray-600);
+            font-size: 13px;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        .trust-statement {
+            background: var(--color-gray-800);
+            color: white;
+            padding: 40px;
+            border-radius: 12px;
+            margin-top: 60px;
+            border-left: 4px solid var(--color-black);
+        }
+
+        .trust-statement h4 {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .trust-statement p {
+            color: rgba(255,255,255,0.9);
+            line-height: 1.7;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: var(--color-beige);
+            color: var(--color-black);
+            text-align: center;
+        }
+
+        .cta-section .style-h2 {
+            color: var(--color-black);
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            color: var(--color-gray-700);
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+
+        .cta-paths {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-bottom: 60px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-path {
+            background: var(--color-white);
+            border: 1px solid var(--color-gray-200);
+            border-radius: 8px;
+            padding: 32px 28px;
+        }
+
+        .cta-path h3 {
+            color: var(--color-black);
+            margin-bottom: 12px;
+            font-size: 20px;
+            font-weight: 400;
+        }
+
+        .cta-path p {
+            font-size: 14px;
+            margin-bottom: 20px;
+            color: var(--color-gray-600);
+            font-weight: 300;
+            line-height: 1.6;
+        }
+
+        .cta-path button {
+            width: 100%;
+        }
+
+        .cta-path .cta-note {
+            font-size: 12px;
+            margin-top: 10px;
+            color: var(--color-gray-500);
+            font-weight: 300;
+        }
+
+        .btn-white {
+            background: var(--color-black);
+            color: white;
+        }
+
+        .btn-white:hover {
+            background: var(--color-gray-800);
+        }
+
+        .contact-info {
+            background: var(--color-white);
+            border-radius: 8px;
+            padding: 48px 40px;
+            margin-top: 60px;
+            text-align: left;
+            border: 1px solid var(--color-gray-200);
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 60px;
+        }
+
+        .contact-info h3 {
+            color: var(--color-black);
+            margin-bottom: 32px;
+            text-align: center;
+            font-weight: 400;
+            font-size: 24px;
+        }
+
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px 40px;
+            margin-bottom: 28px;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: start;
+            gap: 14px;
+        }
+
+        .contact-method i {
+            font-size: 18px;
+            color: var(--color-gray-700);
+            margin-top: 2px;
+        }
+
+        .contact-method-content {
+            flex: 1;
+        }
+
+        .contact-method strong {
+            display: block;
+            margin-bottom: 4px;
+            color: var(--color-black);
+            font-weight: 400;
+            font-size: 14px;
+        }
+
+        .contact-method a {
+            color: var(--color-gray-700);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 300;
+        }
+
+        .contact-method a:hover {
+            color: var(--color-black);
+            text-decoration: underline;
+        }
+
+        .contact-method span {
+            color: var(--color-gray-700);
+            font-size: 14px;
+            font-weight: 300;
+        }
+
+        .contact-info-footer {
+            text-align: center;
+            margin-top: 28px;
+            padding-top: 28px;
+            border-top: 1px solid var(--color-gray-150);
+            font-size: 13px;
+            color: var(--color-gray-600);
+            font-weight: 300;
+            line-height: 1.6;
+        }
+
+        /* Enterprise Nav Section */
+        .enterprise-nav-section {
+            background: var(--color-white);
+            padding: 80px 0;
+            border-top: 1px solid var(--color-gray-200);
+        }
+
+        .enterprise-nav-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .enterprise-nav-header h2 {
+            font-family: var(--font-family-heading);
+            font-size: 38px;
+            line-height: 1.2;
+            margin: 0;
+            font-weight: 400;
+        }
+
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 80px;
+        }
+
+        .nav-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .nav-group h3 {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--color-gray-600);
+            margin-bottom: 24px;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+        }
+
+        .nav-group ul {
+            list-style: none;
+        }
+
+        .nav-group ul li {
+            margin-bottom: 16px;
+        }
+
+        .nav-group ul li a {
+            color: var(--color-black);
+            text-decoration: none;
+            font-size: 16px;
+            transition: opacity 0.2s ease;
+            font-weight: 400;
+        }
+
+        .nav-group ul li a:hover {
+            opacity: 0.6;
+        }
+
+        .nav-group ul li a.active {
+            font-weight: 500;
+        }
+
+        .nav-group-title {
+            margin-top: 32px;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--color-white);
+            padding: 40px 0;
+            border-top: 1px solid var(--color-gray-150);
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+            color: var(--color-gray-600);
+        }
+
+        .footer-compliance {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--color-gray-600);
+        }
+
+        .footer-compliance span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .footer-compliance i {
+            color: var(--color-gray-600);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .style-h1 {
+                font-size: 56px;
+            }
+
+            .style-h2 {
+                font-size: 32px;
+            }
+
+            .hero-content,
+            .use-case-card {
+                grid-template-columns: 1fr;
+            }
+
+            .cards-grid,
+            .features-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .metrics-row {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .nav-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .cta-paths {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 20px;
+            }
+
+            .style-h1 {
+                font-size: 42px;
+            }
+
+            .style-h2 {
+                font-size: 28px;
+            }
+
+            section {
+                padding: var(--section-mb-mobile) 0;
+            }
+
+            .hero-section {
+                padding: 60px 0;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .cards-grid,
+            .features-grid,
+            .security-grid,
+            .nav-grid,
+            .metrics-row {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-stats {
+                grid-template-columns: 1fr;
+            }
+
+            .quick-stats-container {
+                padding: 40px 28px;
+                border-radius: 16px;
+            }
+
+            .quick-stats-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                margin-bottom: 32px;
+            }
+
+            .quick-trust-badges {
+                padding-top: 28px;
+            }
+
+            .quick-trust-badge {
+                font-size: 12px;
+                padding: 8px 14px;
+            }
+
+            .use-case-card {
+                padding: 32px;
+            }
+
+            .contact-methods {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .cta-paths {
+                grid-template-columns: 1fr;
+            }
+
+            .comparison-table {
+                overflow-x: auto;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-in {
+            animation: fadeInUp 0.6s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <strong>Delight Spark 2026</strong> — Where CX Leaders move from AI hype to AI ready. May 7, 2026
+        <a href="#">Learn more →</a>
+    </div>
+
+    <!-- Header -->
+    <header class="layout-header-desk" id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="/" class="logo">delight.ai</a>
+
+                <nav>
+                    <a href="#solutions">Solutions</a>
+                    <a href="#use-cases">Use Cases</a>
+                    <a href="#resources">Resources</a>
+                    <a href="#customers">Customers</a>
+                </nav>
+
+                <div class="header-actions">
+                    <span class="lang-selector">EN</span>
+                    <button class="btn-primary" onclick="scrollToCTA()">
+                        Contact sales
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="style-h1">Stop Staff Burnout. Start Better Patient Care.</h1>
+                    <p class="hero-subheadline">
+                        Delight.ai's AI patient concierge handles routine inquiries 24/7—freeing your healthcare staff to focus on what matters most: patient care, not phone calls.
+                    </p>
+
+                    <button class="btn-primary" onclick="scrollToCTA()">
+                        Request Demo
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="hero-image">
+                    <img src="assets/hero-healthcare-worker-generated.png" alt="Healthcare professional using AI-powered patient engagement platform on tablet in modern medical office" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats Callout Section -->
+    <section class="quick-stats-section">
+        <div class="container">
+            <div class="quick-stats-container">
+                <div class="quick-stats-content">
+                    <div class="quick-stats-grid">
+                        <div class="quick-stat-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>Reduce administrative burden by 35%</strong></span>
+                        </div>
+                        <div class="quick-stat-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>Free up 15+ hours of staff time per week</strong></span>
+                        </div>
+                        <div class="quick-stat-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>Improve patient satisfaction scores by 12 points</strong></span>
+                        </div>
+                        <div class="quick-stat-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>Cut no-show rates by 28%</strong></span>
+                        </div>
+                    </div>
+
+                    <div class="quick-actions">
+                        <button class="btn-primary">
+                            Calculate Your ROI
+                            <i class="fas fa-calculator"></i>
+                        </button>
+                        <button class="btn-secondary">
+                            Watch 3-Min Demo
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+
+                    <div class="quick-trust-badges">
+                        <div class="quick-trust-badge">
+                            <i class="fas fa-shield-alt"></i>
+                            HIPAA/HITECH Compliant
+                        </div>
+                        <div class="quick-trust-badge">
+                            <i class="fas fa-certificate"></i>
+                            SOC 2 Type II
+                        </div>
+                        <div class="quick-trust-badge">
+                            <i class="fas fa-lock"></i>
+                            ISO 27001
+                        </div>
+                        <div class="quick-trust-badge">
+                            <i class="fas fa-globe"></i>
+                            GDPR
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem-section" id="challenges">
+        <div class="container">
+            <div class="section-intro">
+                <h2 class="style-h2">Healthcare's Breaking Point: Why Your Current Approach Isn't Working</h2>
+                <p>
+                    Your staff is drowning. Two in five healthcare workers report their jobs feel unsustainable—not because they don't care, but because they're spending 40% of their shifts on administrative tasks instead of patient care. Every missed appointment costs you revenue. Every billing question pulls staff away from clinical work. Every after-hours call goes unanswered, pushing patients to the ER.
+                </p>
+                <p><strong>It doesn't have to be this way.</strong></p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Your Staff Is Exhausted</h3>
+                    <p>
+                        Healthcare workers spend 30-50% of their time on non-clinical tasks. Replacing a single burned-out employee costs you 6-9 months of salary. With administrative burden affecting 40% of shifts, your team is stretched beyond sustainability.
+                    </p>
+                    <div class="card-stat">
+                        "48.2% of physicians report burnout symptoms"
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-calendar-times"></i>
+                    </div>
+                    <h3>Every No-Show Costs You Twice</h3>
+                    <p>
+                        Missed appointments don't just cost you revenue—they harm patient health outcomes. Patients with high no-show rates are less likely to complete preventive screenings and more likely to rely on emergency care for chronic disease management.
+                    </p>
+                    <div class="card-stat">
+                        "26-day average wait times in major metros"
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Patients Expect 24/7 Access</h3>
+                    <p>
+                        Today's patients compare their healthcare experience to Amazon and their bank. They expect instant responses, seamless digital interactions, and support when they need it—including evenings and weekends when your office is closed.
+                    </p>
+                    <div class="card-stat">
+                        "77% want clear disclosure when AI is used in healthcare"
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution-section" id="solutions">
+        <div class="container">
+            <div class="section-intro">
+                <h2 class="style-h2">The AI Patient Concierge That Remembers Everything</h2>
+                <p>
+                    Unlike traditional chatbots that forget patients the moment a conversation ends, Delight.ai maintains continuous context across every interaction—creating personalized, meaningful experiences that actually improve outcomes.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Memory-First Architecture</h3>
+                        <p>
+                            Traditional chatbots treat every conversation as new. Delight.ai remembers every patient interaction across all channels—from their first inquiry to post-discharge follow-up—creating continuity that patients notice and staff appreciate.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Proactive Engagement</h3>
+                        <p>
+                            We don't just wait for patients to reach out. Delight.ai automatically follows up on pending appointments, overdue screenings, medication adherence, and care plan compliance—closing care gaps before they become costly complications.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Unified AI + Human Platform</h3>
+                        <p>
+                            When situations need a human touch, handoffs are seamless. Our included help desk means your staff has full context from AI interactions—no frustrated patients repeating information.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>True Omnichannel Support</h3>
+                        <p>
+                            Patients start conversations on your website chat, continue via SMS, and follow up on WhatsApp—all with full context. One unified patient experience across chat, SMS, email, voice, WhatsApp, and social media.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Days to Deploy, Not Months</h3>
+                        <p>
+                            Built on Sendbird's proven infrastructure (7B+ conversations/month), Delight.ai deploys in days—not the months required for traditional implementations. Start seeing ROI in weeks, not quarters.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Clinical-Grade Security & Governance</h3>
+                        <p>
+                            HIPAA/HITECH compliant with SOC 2 Type II, GDPR, and ISO 27001 certifications. Full audit trails, role-based access controls, end-to-end encryption, and BAA included. Built-in AI governance frameworks so you can adopt confidently.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases Section -->
+    <section class="use-case-section" id="use-cases">
+        <div class="container">
+            <div class="section-intro">
+                <h2 class="style-h2">Six Ways Delight.ai Transforms Healthcare Operations</h2>
+                <p>
+                    From appointment management to post-discharge care coordination, see exactly how healthcare organizations use Delight.ai to reduce costs, improve outcomes, and free staff for clinical work.
+                </p>
+            </div>
+
+            <!-- Use Case 1: Appointment Management -->
+            <div class="use-case-card">
+                <div class="use-case-content">
+                    <div class="card-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3 class="style-h3">Turn No-Shows Into Completed Visits</h3>
+                    <p>
+                        Intelligent appointment reminders via patients' preferred channels (SMS, email, voice), automatic rescheduling for conflicts, proactive wait list management, and insurance verification before visits—all without staff involvement.
+                    </p>
+
+                    <div class="chat-example">
+                        <div class="chat-message ai">
+                            <div class="chat-label">Delight.ai [48 hours before]</div>
+                            Hi Sarah, reminder: You have an appointment with Dr. Chen on Friday at 2pm. Reply YES to confirm or CHANGE to reschedule.
+                        </div>
+                        <div class="chat-message user">
+                            <div class="chat-label">Patient</div>
+                            CHANGE
+                        </div>
+                        <div class="chat-message ai">
+                            <div class="chat-label">Delight.ai</div>
+                            No problem! Dr. Chen has availability:<br>
+                            • Monday 3/18 at 10am<br>
+                            • Wednesday 3/20 at 2pm<br>
+                            • Thursday 3/21 at 4pm<br>
+                            Which works best?
+                        </div>
+                        <div class="chat-message user">
+                            <div class="chat-label">Patient</div>
+                            Monday 10am
+                        </div>
+                        <div class="chat-message ai">
+                            <div class="chat-label">Delight.ai</div>
+                            Perfect! Rescheduled to Monday 3/18 at 10am. Your insurance is active. You'll receive a reminder 24 hours before.
+                        </div>
+                    </div>
+
+                    <div class="outcomes-grid">
+                        <div class="outcome-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span><strong>28% reduction</strong> in no-show rates</span>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-clock"></i>
+                            <span><strong>15+ staff hours saved</strong> per week</span>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span><strong>$12,000+ monthly revenue</strong> recovered</span>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-smile"></i>
+                            <span><strong>92% patient satisfaction</strong> rate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="use-case-visual">
+                    <img src="assets/appointment-scheduling-generated.png" alt="Patient receiving appointment reminder and rescheduling through AI assistant on mobile device" />
+                </div>
+            </div>
+
+            <!-- Use Case 2: Billing Support -->
+            <div class="use-case-card">
+                <div class="use-case-content">
+                    <div class="card-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3 class="style-h3">Answer Billing Questions Automatically</h3>
+                    <p>
+                        24/7 answers to common billing questions, EOB explanations in plain language, payment plan setup and management, insurance coverage verification, claims status updates, and escalation to billing specialists only when truly needed.
+                    </p>
+
+                    <div class="chat-example">
+                        <div class="chat-message user">
+                            <div class="chat-label">Patient</div>
+                            I got a bill for $847 but I thought my insurance covered this?
+                        </div>
+                        <div class="chat-message ai">
+                            <div class="chat-label">Delight.ai</div>
+                            I can help explain! I see you had a specialist visit on 2/5. Your insurance (BlueCross PPO) covered $1,234, leaving $847 as your responsibility because:<br>
+                            • $500 remaining deductible<br>
+                            • $347 coinsurance (20% of allowed amount)<br><br>
+                            Your total out-of-pocket max this year is $3,000, with $1,245 already met. Would you like to set up a payment plan?
+                        </div>
+                        <div class="chat-message user">
+                            <div class="chat-label">Patient</div>
+                            Yes, monthly payments please
+                        </div>
+                        <div class="chat-message ai">
+                            <div class="chat-label">Delight.ai</div>
+                            Great! I can set up:<br>
+                            • 3 months: $282/month<br>
+                            • 6 months: $141/month<br>
+                            • 12 months: $71/month<br>
+                            Which works best for your budget?
+                        </div>
+                    </div>
+
+                    <div class="outcomes-grid">
+                        <div class="outcome-item">
+                            <i class="fas fa-phone-slash"></i>
+                            <span><strong>42% reduction</strong> in billing call volume</span>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-clock"></i>
+                            <span><strong>18 hours per week</strong> saved</span>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span><strong>35% faster</strong> payment collection</span>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-smile"></i>
+                            <span><strong>89% satisfaction</strong> with billing experience</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="use-case-visual">
+                    <img src="assets/billing-support-generated.png" alt="Patient chatting with AI assistant about medical billing and payment plan options on smartphone" />
+                </div>
+            </div>
+
+            <!-- Use Case 3: 24/7 Support -->
+            <div class="use-case-card">
+                <div class="use-case-content">
+                    <div class="card-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="style-h3">Provide After-Hours Support Without Adding Staff</h3>
+                    <p>
+                        24/7 availability for FAQs and routine questions, intelligent symptom assessment to determine urgency (ER vs. urgent care vs. schedule appointment), self-care guidance for minor issues, chronic condition monitoring check-ins, and prescription refill requests routed appropriately.
+                    </p>
+
+                    <div class="outcomes-grid">
+                        <div class="outcome-item">
+                            <i class="fas fa-comments"></i>
+                            <span><strong>2,400+ inquiries</strong> handled monthly</span>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-hospital"></i>
+                            <span><strong>43% reduction</strong> in unnecessary ED visits</span>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-piggy-bank"></i>
+                            <span><strong>$78,000 monthly</strong> in after-hours savings</span>
+                        </div>
+                        <div class="outcome-item">
+                            <i class="fas fa-star"></i>
+                            <span><strong>91% satisfaction</strong> with triage guidance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="use-case-visual">
+                    <img src="assets/24-7-support-generated.png" alt="Healthcare professional monitoring AI assistance dashboard for 24/7 patient support" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="comparison-section">
+        <div class="container">
+            <div class="section-intro">
+                <h2 class="style-h2">Not All AI Is Created Equal: The Delight.ai Difference</h2>
+                <p>
+                    Most healthcare organizations have tried chatbots before—and been disappointed. Here's why Delight.ai is fundamentally different.
+                </p>
+            </div>
+
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Traditional Chatbots</th>
+                            <th>Delight.ai</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Forget patient history after each conversation</td>
+                            <td><strong>Remember every interaction</strong> across all channels—creating true continuity</td>
+                        </tr>
+                        <tr>
+                            <td>Only react to patient inquiries</td>
+                            <td><strong>Proactively follow up</strong> on appointments, care gaps, medication adherence</td>
+                        </tr>
+                        <tr>
+                            <td>Limited to one channel (usually web chat)</td>
+                            <td><strong>Seamless across all channels:</strong> chat, SMS, email, voice, WhatsApp, social media</td>
+                        </tr>
+                        <tr>
+                            <td>AI and human support operate in silos</td>
+                            <td><strong>Unified platform:</strong> AI + human help desk included, seamless handoffs with full context</td>
+                        </tr>
+                        <tr>
+                            <td>Take months to implement, require IT resources</td>
+                            <td><strong>Deploy in days,</strong> not months—built on proven infrastructure (7B+ conversations/month)</td>
+                        </tr>
+                        <tr>
+                            <td>Generic scripted responses that feel robotic</td>
+                            <td><strong>Personalized responses</strong> based on complete patient history and context</td>
+                        </tr>
+                        <tr>
+                            <td>Unclear security and compliance posture</td>
+                            <td><strong>Healthcare-grade security:</strong> HIPAA, SOC 2, ISO 27001, full audit trails, BAA included</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Metrics Section -->
+    <section class="metrics-section">
+        <div class="container">
+            <div class="section-intro">
+                <h2 class="style-h2">The Numbers That Matter to Healthcare Leaders</h2>
+                <p>
+                    We don't just promise better patient experience—we deliver measurable results across operations, finance, and quality metrics that impact your bottom line and value-based contracts.
+                </p>
+            </div>
+
+            <div class="metrics-compact">
+                <div class="metric-category-section">
+                    <div class="metric-category-title">Operational Efficiency</div>
+                    <div class="metrics-row">
+                        <div class="metric-item">
+                            <div class="metric-value">35%</div>
+                            <div class="metric-description">Reduction in administrative burden on staff</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">18hrs</div>
+                            <div class="metric-description">Staff time saved per week per location</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">Days</div>
+                            <div class="metric-description">Average deployment time, not months</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="metric-category-section">
+                    <div class="metric-category-title">Financial Impact</div>
+                    <div class="metrics-row">
+                        <div class="metric-item">
+                            <div class="metric-value">28%</div>
+                            <div class="metric-description">Decrease in no-show rates</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">$12K+</div>
+                            <div class="metric-description">Monthly revenue recovered from reduced no-shows</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">$78K</div>
+                            <div class="metric-description">Annual savings on after-hours call services</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="metric-category-section">
+                    <div class="metric-category-title">Patient Experience</div>
+                    <div class="metrics-row">
+                        <div class="metric-item">
+                            <div class="metric-value">+12</div>
+                            <div class="metric-description">Points average CSAT improvement</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">91%</div>
+                            <div class="metric-description">Patient satisfaction with AI interactions</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">92%</div>
+                            <div class="metric-description">First-contact resolution rate</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="metric-category-section">
+                    <div class="metric-category-title">Quality & Outcomes</div>
+                    <div class="metrics-row">
+                        <div class="metric-item">
+                            <div class="metric-value">31%</div>
+                            <div class="metric-description">Reduction in 30-day readmission rates</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">5x</div>
+                            <div class="metric-description">Increase in preventive care screening completion</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">+0.7</div>
+                            <div class="metric-description">Stars Medicare Advantage rating improvement</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Section -->
+    <section class="security-section">
+        <div class="container">
+            <div class="section-intro">
+                <h2 class="style-h2">Healthcare-Grade Security You Can Trust</h2>
+                <p>
+                    We understand healthcare data is sacred. Every aspect of Delight.ai is designed for the rigorous security, privacy, and compliance requirements of healthcare organizations.
+                </p>
+            </div>
+
+            <div class="security-grid">
+                <div class="security-category">
+                    <h3>
+                        <i class="fas fa-certificate"></i>
+                        Compliance Certifications
+                    </h3>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>HIPAA/HITECH Compliant</strong>
+                            <p>Full Business Associate Agreement (BAA) included</p>
+                        </div>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>SOC 2 Type II Certified</strong>
+                            <p>Annual third-party security audits</p>
+                        </div>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>ISO 27001 Certified</strong>
+                            <p>International information security standard</p>
+                        </div>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>GDPR Compliant</strong>
+                            <p>Privacy-first architecture and data handling</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="security-category">
+                    <h3>
+                        <i class="fas fa-shield-alt"></i>
+                        Data Protection
+                    </h3>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>End-to-End Encryption</strong>
+                            <p>All patient communications encrypted in transit and at rest</p>
+                        </div>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>Role-Based Access Controls</strong>
+                            <p>Granular permissions for your staff</p>
+                        </div>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>Audit Logs</strong>
+                            <p>Complete tracking of all patient interactions and system access</p>
+                        </div>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>Data Residency Options</strong>
+                            <p>Store data in your preferred geographic location</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="security-category">
+                    <h3>
+                        <i class="fas fa-robot"></i>
+                        AI Governance
+                    </h3>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>Transparency Built-In</strong>
+                            <p>Patients always know when interacting with AI</p>
+                        </div>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>Human Oversight</strong>
+                            <p>Clinical staff can review and intervene at any time</p>
+                        </div>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>Quality Assurance</strong>
+                            <p>Ongoing monitoring of AI responses for accuracy</p>
+                        </div>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>Escalation Protocols</strong>
+                            <p>Automatic handoff to humans for sensitive situations</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="security-category">
+                    <h3>
+                        <i class="fas fa-server"></i>
+                        Reliability
+                    </h3>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>99.9% Uptime SLA</strong>
+                            <p>Enterprise-grade infrastructure reliability</p>
+                        </div>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>Disaster Recovery</strong>
+                            <p>Comprehensive backup and recovery procedures</p>
+                        </div>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>Scalability</strong>
+                            <p>Built on Sendbird (7B+ conversations/month)</p>
+                        </div>
+                    </div>
+                    <div class="security-item">
+                        <i class="fas fa-check"></i>
+                        <div>
+                            <strong>24/7 Support</strong>
+                            <p>Your team has access to technical support anytime</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trust-statement">
+                <h4>Your Data Never Leaves Secure Environments</h4>
+                <p>
+                    Patient data is stored in HIPAA-compliant infrastructure with bank-level encryption. Our AI models never train on your patient data. You maintain full ownership and control of all healthcare information.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <h2 class="style-h2">Ready to Transform Your Healthcare Operations?</h2>
+            <p>
+                Join forward-thinking healthcare organizations that are reducing staff burnout, improving patient satisfaction, and succeeding in value-based care with AI that actually works.
+            </p>
+
+            <div class="cta-paths">
+                <div class="cta-path">
+                    <h3>See Your Numbers</h3>
+                    <p>Get a custom ROI analysis based on your organization's specific metrics.</p>
+                    <button class="btn-primary btn-white">
+                        Calculate Your ROI
+                        <i class="fas fa-calculator"></i>
+                    </button>
+                    <p class="cta-note">Takes 2 minutes. No email required.</p>
+                </div>
+
+                <div class="cta-path">
+                    <h3>See It in Action</h3>
+                    <p>Watch a 3-minute product tour showing real healthcare scenarios.</p>
+                    <button class="btn-primary btn-white">
+                        Watch Demo
+                        <i class="fas fa-play"></i>
+                    </button>
+                    <p class="cta-note">No registration required.</p>
+                </div>
+            </div>
+
+            <div class="contact-info">
+                <h3>Have Questions? Let's Talk</h3>
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <i class="fas fa-phone"></i>
+                        <div class="contact-method-content">
+                            <strong>Call:</strong>
+                            <a href="tel:1-800-335-4448">1-800-DELIGHT (335-4448)</a>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fas fa-envelope"></i>
+                        <div class="contact-method-content">
+                            <strong>Email:</strong>
+                            <a href="mailto:healthcare@delight.ai">healthcare@delight.ai</a>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fas fa-comments"></i>
+                        <div class="contact-method-content">
+                            <strong>Chat:</strong>
+                            <span>Available 24/7 on this page</span>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fas fa-calendar-alt"></i>
+                        <div class="contact-method-content">
+                            <strong>Schedule:</strong>
+                            <a href="#schedule">Book time with our healthcare team</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-info-footer">
+                    <strong>Office Hours:</strong> Monday-Friday, 8am-6pm ET<br>
+                    <strong>Emergency Support:</strong> 24/7 for Enterprise customers
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enterprise AI Customer Experience Section -->
+    <section class="enterprise-nav-section">
+        <div class="container">
+            <div class="enterprise-nav-header">
+                <h2>Enterprise AI<br>customer experience</h2>
+                <button class="btn-primary">Contact sales</button>
+            </div>
+
+            <div class="nav-grid">
+                <div class="nav-group">
+                    <h3>AI CAPABILITIES</h3>
+                    <ul>
+                        <li><a href="#">Omnipresent</a></li>
+                        <li><a href="#">Voice AI agent</a></li>
+                        <li><a href="#">AI copilot</a></li>
+                        <li><a href="#">AI agent integrations</a></li>
+                        <li><a href="#">Product releases</a></li>
+                    </ul>
+                    <h3 class="nav-group-title">DELIGHT.AI OVERVIEW</h3>
+                    <ul>
+                        <li><a href="#">Why choose delight.ai</a></li>
+                        <li><a href="#">AI agent platform</a></li>
+                        <li><a href="#">AI agent builder</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav-group">
+                    <h3>INDUSTRY</h3>
+                    <ul>
+                        <li><a href="#">Retail</a></li>
+                        <li><a href="#">B2B</a></li>
+                        <li><a href="#" class="active">Healthcare</a></li>
+                        <li><a href="#">On-demand</a></li>
+                        <li><a href="#">Financial services</a></li>
+                        <li><a href="#">Travel & hospitality</a></li>
+                    </ul>
+                    <h3 class="nav-group-title">USE CASE</h3>
+                    <ul>
+                        <li><a href="#">Customer service</a></li>
+                        <li><a href="#">Enterprise</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav-group">
+                    <h3>RESOURCES</h3>
+                    <ul>
+                        <li><a href="#">Customer stories</a></li>
+                        <li><a href="#">Ebooks & guides</a></li>
+                        <li><a href="#">Webinars & podcasts</a></li>
+                        <li><a href="#">ROI calculator</a></li>
+                        <li><a href="#">Delight AI perspectives</a></li>
+                    </ul>
+                    <h3 class="nav-group-title">DEVELOPER</h3>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Server status</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav-group">
+                    <h3>COMPANY</h3>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Customers</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">News</a></li>
+                        <li><a href="#">Partners</a></li>
+                        <li><a href="#">Security & compliance</a></li>
+                        <li><a href="#">RFP template</a></li>
+                    </ul>
+                    <h3 class="nav-group-title">SUPPORT</h3>
+                    <ul>
+                        <li><a href="#cta">Contact sales</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>© 2026 Delight.ai. All rights reserved.</p>
+                <div class="footer-compliance">
+                    <span><i class="fas fa-check-circle"></i> HIPAA Compliant</span>
+                    <span><i class="fas fa-check-circle"></i> SOC 2 Type II</span>
+                    <span><i class="fas fa-check-circle"></i> ISO 27001</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 10) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth scroll to CTA
+        function scrollToCTA() {
+            document.getElementById('cta').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Animate stats on scroll
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card, .metric-card, .feature-item').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
