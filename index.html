@@ -13,8 +13,8 @@
     <style>
         :root {
             /* Typography Families */
-            --font-family-primary: system-ui, -apple-system, 'Segoe UI', sans-serif;
-            --font-family-heading: Georgia, 'Times New Roman', serif;
+            --font-family-primary: 'Helvetica Now Text', system-ui, -apple-system, sans-serif;
+            --font-family-heading: 'Serrif', Georgia, serif;
 
             /* Primary Brand Colors */
             --color-black: #000000;
@@ -105,6 +105,14 @@
             font-weight: 500;
             color: var(--color-black);
             text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-img {
+            height: 70px;
+            width: auto;
+            display: block;
         }
 
         .capabilities-btn {
@@ -166,6 +174,7 @@
             display: inline-flex;
             align-items: center;
             gap: 12px;
+            text-decoration: none;
         }
 
         .btn-primary:hover {
@@ -187,6 +196,7 @@
             display: inline-flex;
             align-items: center;
             gap: 12px;
+            text-decoration: none;
         }
 
         .btn-secondary:hover {
@@ -201,7 +211,7 @@
             line-height: 110%;
             letter-spacing: -1.28px;
             margin-bottom: 24px;
-            font-weight: 400;
+            font-weight: 500;
         }
 
         .style-h2 {
@@ -210,7 +220,7 @@
             line-height: 120%;
             letter-spacing: -0.76px;
             margin-bottom: 24px;
-            font-weight: 400;
+            font-weight: 500;
         }
 
         .style-h3 {
@@ -218,7 +228,7 @@
             font-size: 24px;
             line-height: 130%;
             margin-bottom: 16px;
-            font-weight: 400;
+            font-weight: 500;
         }
 
         /* Hero Section */
@@ -496,7 +506,7 @@
         .card h3 {
             color: var(--color-black);
             margin-bottom: 12px;
-            font-weight: 400;
+            font-weight: 500;
         }
 
         .card p {
@@ -557,7 +567,7 @@
             color: var(--color-black);
             font-size: 20px;
             margin-bottom: 12px;
-            font-weight: 400;
+            font-weight: 500;
         }
 
         .feature-content p {
@@ -673,34 +683,38 @@
             background: var(--color-white);
         }
 
-        .metrics-compact {
-            margin-top: 60px;
-            max-width: 1000px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .metric-category-section {
-            margin-bottom: 48px;
-        }
-
-        .metric-category-section:last-child {
-            margin-bottom: 0;
-        }
-
-        .metric-category-title {
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 1.2px;
-            color: var(--color-gray-600);
-            font-weight: 500;
-            margin-bottom: 20px;
-        }
-
-        .metrics-row {
+        .metrics-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: 32px;
+            margin-top: 60px;
+        }
+
+        .metric-category-card {
+            background: var(--color-white);
+            border: 1px solid var(--color-gray-200);
+            border-radius: 8px;
+            padding: 32px;
+        }
+
+        .metric-category-card h3 {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--color-black);
+            margin-bottom: 24px;
+            font-weight: 500;
+        }
+
+        .metric-category-card h3 i {
+            font-size: 20px;
+            color: var(--color-gray-700);
+        }
+
+        .metric-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
         }
 
         .metric-item {
@@ -795,7 +809,7 @@
             align-items: center;
             gap: 10px;
             margin-bottom: 20px;
-            font-weight: 400;
+            font-weight: 500;
         }
 
         .security-category h3 i {
@@ -841,6 +855,7 @@
         .trust-statement h4 {
             font-size: 20px;
             margin-bottom: 12px;
+            font-weight: 500;
         }
 
         .trust-statement p {
@@ -887,7 +902,7 @@
             color: var(--color-black);
             margin-bottom: 12px;
             font-size: 20px;
-            font-weight: 400;
+            font-weight: 500;
         }
 
         .cta-path p {
@@ -898,8 +913,9 @@
             line-height: 1.6;
         }
 
-        .cta-path button {
+        .cta-path .btn-primary {
             width: 100%;
+            justify-content: center;
         }
 
         .cta-path .cta-note {
@@ -935,7 +951,7 @@
             color: var(--color-black);
             margin-bottom: 32px;
             text-align: center;
-            font-weight: 400;
+            font-weight: 500;
             font-size: 24px;
         }
 
@@ -1018,7 +1034,7 @@
             font-size: 38px;
             line-height: 1.2;
             margin: 0;
-            font-weight: 400;
+            font-weight: 500;
         }
 
         .nav-grid {
@@ -1124,8 +1140,8 @@
                 grid-template-columns: 1fr 1fr;
             }
 
-            .metrics-row {
-                grid-template-columns: 1fr 1fr;
+            .metrics-grid {
+                grid-template-columns: 1fr;
             }
 
             .nav-grid {
@@ -1166,9 +1182,6 @@
             .features-grid,
             .security-grid,
             .nav-grid,
-            .metrics-row {
-                grid-template-columns: 1fr;
-            }
 
             .hero-stats {
                 grid-template-columns: 1fr;
@@ -1240,21 +1253,23 @@
     <header class="layout-header-desk" id="header">
         <div class="container">
             <div class="header-content">
-                <a href="/" class="logo">delight.ai</a>
+                <a href="/" class="logo">
+                    <img src="assets/delight-logo.png" alt="Delight.ai" class="logo-img">
+                </a>
 
                 <nav>
-                    <a href="#solutions">Solutions</a>
-                    <a href="#use-cases">Use Cases</a>
-                    <a href="#resources">Resources</a>
-                    <a href="#customers">Customers</a>
+                    <a href="https://delight.ai/">Solutions</a>
+                    <a href="https://delight.ai/">Use Cases</a>
+                    <a href="https://delight.ai/">Resources</a>
+                    <a href="https://delight.ai/">Customers</a>
                 </nav>
 
                 <div class="header-actions">
                     <span class="lang-selector">EN</span>
-                    <button class="btn-primary" onclick="scrollToCTA()">
+                    <a href="https://delight.ai/contact-sales" class="btn-primary">
                         Contact sales
                         <i class="fas fa-arrow-right"></i>
-                    </button>
+                    </a>
                 </div>
             </div>
         </div>
@@ -1265,15 +1280,15 @@
         <div class="container">
             <div class="hero-content">
                 <div class="hero-text">
-                    <h1 class="style-h1">Stop Staff Burnout. Start Better Patient Care.</h1>
+                    <h1 class="style-h1">Free your Staff. Elevate Care.</h1>
                     <p class="hero-subheadline">
-                        Delight.ai's AI patient concierge handles routine inquiries 24/7—freeing your healthcare staff to focus on what matters most: patient care, not phone calls.
+                        Delight.ai's AI patient concierge handles routine inquiries 24/7—freeing your healthcare staff to focus on what matters most: patient care
                     </p>
 
-                    <button class="btn-primary" onclick="scrollToCTA()">
+                    <a href="https://delight.ai/contact-sales" class="btn-primary">
                         Request Demo
                         <i class="fas fa-arrow-right"></i>
-                    </button>
+                    </a>
                 </div>
 
                 <div class="hero-image">
@@ -1308,14 +1323,14 @@
                     </div>
 
                     <div class="quick-actions">
-                        <button class="btn-primary">
+                        <a href="https://delight.ai/roi-calculator" class="btn-primary">
                             Calculate Your ROI
                             <i class="fas fa-calculator"></i>
-                        </button>
-                        <button class="btn-secondary">
+                        </a>
+                        <a href="https://delight.ai/contact-sales" class="btn-secondary">
                             Watch 3-Min Demo
                             <i class="fas fa-play"></i>
-                        </button>
+                        </a>
                     </div>
 
                     <div class="quick-trust-badges">
@@ -1485,7 +1500,7 @@
     <section class="use-case-section" id="use-cases">
         <div class="container">
             <div class="section-intro">
-                <h2 class="style-h2">Six Ways Delight.ai Transforms Healthcare Operations</h2>
+                <h2 class="style-h2">Delight.ai Transforms Healthcare Operations</h2>
                 <p>
                     From appointment management to post-discharge care coordination, see exactly how healthcare organizations use Delight.ai to reduce costs, improve outcomes, and free staff for clinical work.
                 </p>
@@ -1717,10 +1732,13 @@
                 </p>
             </div>
 
-            <div class="metrics-compact">
-                <div class="metric-category-section">
-                    <div class="metric-category-title">Operational Efficiency</div>
-                    <div class="metrics-row">
+            <div class="metrics-grid">
+                <div class="metric-category-card">
+                    <h3>
+                        <i class="fas fa-tasks"></i>
+                        Operational Efficiency
+                    </h3>
+                    <div class="metric-list">
                         <div class="metric-item">
                             <div class="metric-value">35%</div>
                             <div class="metric-description">Reduction in administrative burden on staff</div>
@@ -1736,9 +1754,12 @@
                     </div>
                 </div>
 
-                <div class="metric-category-section">
-                    <div class="metric-category-title">Financial Impact</div>
-                    <div class="metrics-row">
+                <div class="metric-category-card">
+                    <h3>
+                        <i class="fas fa-dollar-sign"></i>
+                        Financial Impact
+                    </h3>
+                    <div class="metric-list">
                         <div class="metric-item">
                             <div class="metric-value">28%</div>
                             <div class="metric-description">Decrease in no-show rates</div>
@@ -1754,9 +1775,12 @@
                     </div>
                 </div>
 
-                <div class="metric-category-section">
-                    <div class="metric-category-title">Patient Experience</div>
-                    <div class="metrics-row">
+                <div class="metric-category-card">
+                    <h3>
+                        <i class="fas fa-smile"></i>
+                        Patient Experience
+                    </h3>
+                    <div class="metric-list">
                         <div class="metric-item">
                             <div class="metric-value">+12</div>
                             <div class="metric-description">Points average CSAT improvement</div>
@@ -1772,9 +1796,12 @@
                     </div>
                 </div>
 
-                <div class="metric-category-section">
-                    <div class="metric-category-title">Quality & Outcomes</div>
-                    <div class="metrics-row">
+                <div class="metric-category-card">
+                    <h3>
+                        <i class="fas fa-heart-pulse"></i>
+                        Quality & Outcomes
+                    </h3>
+                    <div class="metric-list">
                         <div class="metric-item">
                             <div class="metric-value">31%</div>
                             <div class="metric-description">Reduction in 30-day readmission rates</div>
@@ -1966,20 +1993,20 @@
                 <div class="cta-path">
                     <h3>See Your Numbers</h3>
                     <p>Get a custom ROI analysis based on your organization's specific metrics.</p>
-                    <button class="btn-primary btn-white">
+                    <a href="https://delight.ai/roi-calculator" class="btn-primary btn-white">
                         Calculate Your ROI
                         <i class="fas fa-calculator"></i>
-                    </button>
+                    </a>
                     <p class="cta-note">Takes 2 minutes. No email required.</p>
                 </div>
 
                 <div class="cta-path">
                     <h3>See It in Action</h3>
                     <p>Watch a 3-minute product tour showing real healthcare scenarios.</p>
-                    <button class="btn-primary btn-white">
+                    <a href="https://delight.ai/contact-sales" class="btn-primary btn-white">
                         Watch Demo
                         <i class="fas fa-play"></i>
-                    </button>
+                    </a>
                     <p class="cta-note">No registration required.</p>
                 </div>
             </div>
@@ -2029,7 +2056,7 @@
         <div class="container">
             <div class="enterprise-nav-header">
                 <h2>Enterprise AI<br>customer experience</h2>
-                <button class="btn-primary">Contact sales</button>
+                <a href="https://delight.ai/contact-sales" class="btn-primary">Contact sales</a>
             </div>
 
             <div class="nav-grid">
@@ -2097,7 +2124,7 @@
                     </ul>
                     <h3 class="nav-group-title">SUPPORT</h3>
                     <ul>
-                        <li><a href="#cta">Contact sales</a></li>
+                        <li><a href="https://delight.ai/contact-sales">Contact sales</a></li>
                     </ul>
                 </div>
             </div>
